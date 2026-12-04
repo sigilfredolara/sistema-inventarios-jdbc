@@ -1,0 +1,7 @@
+# Configuración de conexión JDBC del Sistema de Inventarios ACIEL.
+# Copie este archivo como config/db.properties y ajuste los valores.
+# El archivo config/db.properties no se versiona porque contiene la clave.
+
+db.url=jdbc:mysql://127.0.0.1:3306/sistema_inventarios?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=America/Bogota&characterEncoding=UTF-8
+db.usuario=inventario
+db.clave=CAMBIAR_ESTA_CLAVE
