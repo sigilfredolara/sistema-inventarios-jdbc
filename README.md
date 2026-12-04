@@ -141,6 +141,15 @@ comprobación.
 - Código: https://github.com/sigilfredolara/sistema-inventarios-jdbc
 - Sistema web completo: https://github.com/sigilfredolara/sistema-inventarios-aciel
 
+## Informe de la evidencia
+
+El informe técnico con la explicación del diseño, el código, las pruebas y las capturas
+de ejecución se encuentra en:
+
+- `docs/informe/Sigilfredo_lara_GA7-220501096-AA2-EV01.pdf`
+- `docs/informe/Sigilfredo_lara_GA7-220501096-AA2-EV01.docx`
+- `ENLACE_REPOSITORIO.txt`
+
 ## Autor
 
 **Sigilfredo Lara González**  

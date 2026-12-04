@@ -1,0 +1,10 @@
+Repositorio del proyecto
+=======================
+
+https://github.com/sigilfredolara/sistema-inventarios-jdbc
+
+Evidencia : GA7-220501096-AA2-EV01 - Codificación de módulos del software
+Aprendiz  : Sigilfredo Lara González
+Programa  : Análisis y Desarrollo de Software
+Rama      : main
+Commit    : 445987d (código) / ca4de6a (pruebas)
